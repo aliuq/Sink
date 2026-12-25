@@ -145,7 +145,7 @@ export default defineConfig(({ isPreview, mode }) => {
       name: mode === 'test' ? 'sink' : resolved.workerName,
       entrypoint: '.output/server/worker.mjs',
       compatibilityDate: '2026-07-13',
-      compatibilityFlags: ['nodejs_compat'],
+      compatibilityFlags: ['nodejs_compat', 'global_fetch_strictly_public'],
       observability: {
         logs: {
           enabled: true,
